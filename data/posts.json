@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "why-bjj-makes-devs-better",
+    "title": "Why BJJ Makes Developers Better",
+    "date": "2025-09-02",
+    "excerpt": "Discipline, feedback loops, and problem-solving on the mat map directly to code craftsmanship.",
+    "cover": "assets/gallery_04.jpg",
+    "content": "<p>On the mat, you learn to test, iterate, and ship under pressure. In code, it's the same loop: attempt, fail, adapt, succeed.</p>"
+  },
+  {
+    "slug": "gi-or-nogi-for-productivity",
+    "title": "Gi or No-Gi: Which Builds More Productivity?",
+    "date": "2025-09-03",
+    "excerpt": "Structure versus speed, grips versus scrambles \u2014 and what that means for your sprint planning.",
+    "cover": "assets/gallery_05.jpg",
+    "content": "<p>Gi slows you down and forces structure; no-gi rewards speed and adaptability. Both styles have analogues in software delivery.</p>"
+  },
+  {
+    "slug": "my-training-stack",
+    "title": "My Training Stack (Tech + Gym)",
+    "date": "2025-09-04",
+    "excerpt": "From IDE themes to gi patches \u2014 a practical stack for focus, flow, and fun.",
+    "cover": "assets/gallery_06.jpg",
+    "content": "<ul><li>Editor: JetBrains Mono + dark slate theme</li><li>Camera: gym footage presets</li><li>Recovery: hang work + mobility timers</li></ul>"
+  }
+]

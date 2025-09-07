@@ -1,0 +1,1 @@
+TAPOUT.dev static site scaffold (gallery, shop, blog, newsletter).

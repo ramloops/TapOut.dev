@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tee_black",
+    "name": "TapOut.dev Classic Tee",
+    "price": 28,
+    "img": "assets/gallery_01.jpg",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": "patch_round",
+    "name": "Round Patch \u2013 Bracket Dash",
+    "price": 9,
+    "img": "assets/gallery_02.jpg",
+    "options": [
+      "One Size"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": "hoodie_slate",
+    "name": "Slate Hoodie \u2013 Minimal Mark",
+    "price": 56,
+    "img": "assets/gallery_03.jpg",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "Limited"
+  }
+]
